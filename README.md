@@ -1,13 +1,20 @@
-# Sales & Demand Forecasting for Businesses
-
-## Internship
-Future Interns – Machine Learning Internship
-
-## Task
-Task 1 – Sales & Demand Forecasting
+# Sales and Demand Forecasting Using Machine Learning
 
 ## Project Overview
-This project uses Machine Learning to predict future sales based on historical business data.
+This project develops a Machine Learning system to forecast future sales using historical sales data. It helps businesses understand demand patterns and make better inventory and sales planning decisions.
+
+## Objectives
+- Analyze historical sales data.
+- Identify sales trends and patterns.
+- Build a Machine Learning forecasting model.
+- Predict future sales for different stores and items.
+- Generate business insights and visual reports.
+
+## Dataset
+**Dataset:** Store Item Demand Forecasting Challenge  
+**Source:** [Kaggle Dataset](https://www.kaggle.com/competitions/demand-forecasting-kernels-only/data)
+
+The dataset contains historical daily sales records for 10 stores and 50 items.
 
 ## Technologies Used
 - Python
@@ -16,47 +23,75 @@ This project uses Machine Learning to predict future sales based on historical b
 - Matplotlib
 - Scikit-learn
 - Jupyter Notebook
+- Joblib
 
-## Machine Learning Algorithm
-Random Forest Regression
+## Methodology
+1. Data loading and preprocessing.
+2. Exploratory Data Analysis.
+3. Missing value and duplicate checks.
+4. Date-based feature engineering.
+5. Lag and rolling average feature creation.
+6. Time-based training and validation split.
+7. Random Forest model training and optimization.
+8. Recursive time-series forecasting.
+9. Model evaluation and error analysis.
+10. Business insights and report generation.
 
-## Dataset Source
+## Model Performance
 
-The dataset used in this project is the **Store Item Demand Forecasting Challenge** from Kaggle.
+Final Recursive Validation Results:
 
-Dataset Link: https://www.kaggle.com/competitions/demand-forecasting-kernels-only/data
+| Metric | Value |
+|---|---:|
+| MAE | 6.6174 |
+| RMSE | 8.7167 |
+| WAPE | 12.1128% |
 
-The dataset contains historical sales data for different stores and items. It is used to train and evaluate the Machine Learning model for sales forecasting.
+## Forecast Results
+- Forecast period: January 1, 2018 – March 31, 2018.
+- Total predictions: 45,000.
+- Stores covered: 10.
+- Items covered: 50.
 
-**Dataset Files:**
-- train.csv
-- test.csv
-- sample_submission.csv
+## Business Insights
+- Store 2 has the highest forecasted sales.
+- Store 7 has the lowest forecasted sales.
+- Item 28 has the highest forecasted demand.
+- Item 5 has the lowest forecasted demand.
+- March 2018 has the highest forecasted monthly sales.
 
-## Project Workflow
-1. Data Loading
-2. Exploratory Data Analysis
-3. Data Cleaning
-4. Feature Engineering
-5. Model Training
-6. Future Sales Prediction
-7. Model Evaluation
-8. Data Visualization
+## Project Outputs
+- `sales_forecast_submission.csv` – Final sales predictions.
+- `outputs/visualizations/` – Forecast charts.
+- `outputs/reports/` – Business and model evaluation reports.
+- `Sales_Forecasting.ipynb` – Complete project notebook.
+- `requirements.txt` – Required Python libraries.
 
-## Evaluation Metrics
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
+## How to Run the Project
 
-## Output
-- Sales Forecast Visualization
-- Future Sales Prediction CSV
-- Trained Machine Learning Model
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/asha-006/FUTURE_ML_01.git
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Place the downloaded dataset files in the `data/` folder.
+
+4. Open `Sales_Forecasting.ipynb` using Jupyter Notebook.
+
+5. Run all notebook cells.
 
 ## Conclusion
-This project helps businesses forecast future sales and improve demand planning.
+This project demonstrates how Machine Learning and time-series forecasting can help businesses predict future demand, improve inventory management, identify sales trends, and make data-driven decisions.
 
-## Author
-Asha
+---
 
-## Internship Organization
-Future Interns
+**Internship:** Future Interns – Machine Learning Internship  
+**Task:** FUTURE_ML_01 – Sales and Demand Forecasting  
+**GitHub:** https://github.com/asha-006/FUTURE_ML_01
