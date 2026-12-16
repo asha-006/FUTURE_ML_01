@@ -24,6 +24,7 @@ The dataset contains historical daily sales records for 10 stores and 50 items.
 - Scikit-learn
 - Jupyter Notebook
 - Joblib
+- streamlit
 
 ## Methodology
 1. Data loading and preprocessing.
